@@ -8,6 +8,7 @@ Las columnas sueldos y prestamos tienen más decimales de los que deberían pero
 Observo que los nombres de las columnas no son como en la actividad se espera. También lo cambiaré desde R. 
 
 ## Código en R.
+
 las etiquetas **levels** y **labels** ayudan a resolver el problema de la factorización.
 
 ``
