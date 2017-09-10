@@ -31,4 +31,4 @@ Lo que haré será tener una "hojaEnSucio.R". En ella me siento libre de realiza
  
 ## Avance
 Primera aproximación: [imito lo de resources](https://github.com/meetsCode/Mod2T3Luis/wiki/Primera-aproximación:-imito-lo-de-resources#primera-aproximación-imito-lo-de-resources)  
-Primera aproximación: [absorción de los datos](https://github.com/meetsCode/Mod2T3Luis.wiki.git)
+Primera aproximación: [absorción de los datos](https://github.com/meetsCode/Mod2T3Luis/wiki/Primera-aproximación:-absorción-de-los-datos)
