@@ -17,5 +17,5 @@ Por último debo predecir los datos faltantes y con todos ellos volver a empezar
 Lo que haré será tener una "hojaEnSucio.R". En ella me siento libre de realizar todas las pruebas de código que desee. No tengo que ir borrando mis ensayos sino que las líneas se van acumulado consecutivamente. Aquellas líneas que se consoliden para la correcta ejecución del ejercicio se pasan al documento "PasosFuncionan.R"
  
 ## Avance
-Primera aproximación: imito lo de resources  
+Primera aproximación: [imito lo de resources](https://github.com/meetsCode/Mod2T3Luis/wiki/Primera-aproximación:-imito-lo-de-resources#primera-aproximación-imito-lo-de-resources)  
 Primera aproximación: absorción de los datos
