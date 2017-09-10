@@ -4,6 +4,17 @@ Acabo de descubrir el Wiki y voy a probarlo con este ejercicio que en teoría no
 ## Cuestiones.
 Debo tener claro qué estoy haciendo en este ejercicio y aprovechar su punto clave para experimentar.
 Está claro que este es un ejercicio en el que ya debo mostrar mis conocimientos pero también debo descubrir mis carencias y cubirlas.
+[R squared?](http://people.duke.edu/~rnau/rsquared.htm)
+[hipotesis nula?](http://psc.dss.ucdavis.edu/faculty_sites//sommerb/sommerdemo/stat_inf/null.htm)
+### Matriz de confusión:
+[búsqueda](https://www.google.es/search?q=matriz+de+confusion&oq=matriz+de+confusi&aqs=chrome.0.0j69i57j0l4.3192j0j7&sourceid=chrome&ie=UTF-8)
+
+
+[sensibilidad](https://es.wikipedia.org/wiki/Sensibilidad_(epidemiolog%C3%ADa))
+
+[ en Esp](https://es.wikipedia.org/wiki/Matriz_de_confusi%C3%B3n)
+
+
 ## Ejercicio.
 El ejercicio es sencillo. Una empresa ha hecho una encuesta para conocer las marcas que prefieren sus clientes en función de algunas de sus atributos. Es lógico pensar que se encontrará una relación entre el sueldo y marcas caras pero ¿Hay algo más?
 El caso es que al recoger la encuesta algunos datos se han perdido. Para no perder esa información se pide que completemos los datos con lo que sí sabemos y luego hagamos el análisis.
