@@ -17,7 +17,7 @@ dataFormated$credit <- as.integer(dataRaw$credit)
 factor(dataRaw, levels = c(0, 1, 2, 3, 4),
                 labels = c("Less_than_High_School_Degree",  
                            "Master_s_Doctoral_or_Professional_Degree"))
-``
+``  
 Las etiquetas **levels** y **labels** ayudan a resolver el problema de la factorización.
 
 como se ve
