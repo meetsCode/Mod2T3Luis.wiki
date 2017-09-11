@@ -13,7 +13,7 @@ Luego buscar columnas que sean resultados de operaciones de otras. ¿Están los 
 Los outliers son cifras que se salen del comportamiento del grupo. ¿Son correctas? ¿Las debo eliminar por incorrectas o por el contrario su comportamiento es especial y debo atenderlas? En cualquier caso debo anotar las que quito y porqué.
 ## Columnas
 ¿Entiendo lo que representa cada columna? ¿Su nombre lo representa o lleva a confusión? ¿Tienen sentido sus valores/Unidades?
-### Overfit
+### Correlación, Overfit
 ¿Hay columnas relacionadas que contienen dos veces la misma información. Hay métodos muy sensibles al overfit y eso hay que tenerlo en cuenta.
 ## Final
 Cuando los datos están limpios puedo pasar al siguiente paso: El modelo
