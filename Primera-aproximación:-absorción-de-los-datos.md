@@ -9,7 +9,6 @@ Observo que los nombres de las columnas no son como en la actividad se espera. T
 ## Código en R.
 Este es una representación de las líneas más importantes de este código.
 ````
-``
 dataFormated$salary <- round(dataRaw$salary, digits = 2)  
 . . .   
 
