@@ -12,9 +12,9 @@ o
 
 [sensibilidad](https://es.wikipedia.org/wiki/Sensibilidad_(epidemiolog%C3%ADa))
 [matriz en inglés](http://www2.cs.uregina.ca/~dbd/cs831/notes/confusion_matrix/confusion_matrix.html)
-[ en Esp](https://es.wikipedia.org/wiki/Matriz_de_confusi%C3%B3n)
+[ en Esp](https://es.wikipedia.org/wiki/Matriz_de_confusi%C3%B3n) 
 ### Deming Shewhart
-[vignette](https://cran.r-project.org/web/packages/qualityTools/vignettes/qualityTools.pdf)
+[vignette](https://cran.r-project.org/web/packages/qualityTools/vignettes/qualityTools.pdf) ;
 [paquete](https://cran.r-project.org/web/packages/qcc/index.html)
 
 
