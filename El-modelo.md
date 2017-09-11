@@ -60,6 +60,54 @@ knnModel <- train(brand ~.,
                   tuneLength=10)
 ````
 Me ha tardado unos 10 minutos (23:06 hasta 23:16) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
+#### resumen del resultado:
+a los mensajes:
+````
+knnModel
+#predictor variables
+predictors(knnModel)
+````
+y devuelven:
+````
+k-Nearest Neighbors 
+
+7501 samples
+   6 predictor
+   2 classes: 'Acer', 'Sony' 
+
+Pre-processing: centered (34), scaled (34) 
+Resampling: Cross-Validated (10 fold, repeated 10 times) 
+Summary of sample sizes: 6750, 6751, 6751, 6751, 6751, 6750, ... 
+Resampling results across tuning parameters:
+
+  k   Accuracy   Kappa     
+   5  0.5571924  0.03994642
+   7  0.5762839  0.06455262
+   9  0.5836717  0.06818617
+  11  0.5904045  0.07014177
+  13  0.5937499  0.06874443
+  15  0.5957645  0.06476961
+  17  0.6006151  0.06751793
+  19  0.6022682  0.06497997
+  21  0.6002817  0.05459267
+  23  0.5982815  0.04525399
+
+Accuracy was used to select the optimal model using  the largest value.
+The final value used for the model was k = 19.
+
+. . . 
+
+[1] "salary"                                         "age"                                           
+ [3] "elevelHigh_School_Degree"                       "elevelSome_College"                            
+ [5] "elevelx4_Year_College_Degree"                   "elevelMaster_s_Doctoral_or_Professional_Degree"
+ [7] "carBuick"                                       "carCadillac"                                   
+ [9] "carChevrolet"                                   "carChrysler"                                   
+[11] "carDodge"   . . .    
+
+````
+No entiendo el mensaje de "parameters" ¿Se limita a enumerarlos?
+
+El caso es que K=19 es el ideal.
 
 
 ***
