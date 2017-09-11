@@ -1,21 +1,18 @@
 # Escoger el modelo 
 ## Introducción
-En este ejercicio hacemos dos modelos (o uno dos veces). El primero es para completar las soluciones faltantes del estudio. Una vez que tengamos todas las instancias completas hacernos un segundo modelo con el que concluir cual es el tipo de cliente que tenemos.
-
-## Completando las carencias.
-Como se indica en la tarea tenemos dos ficheros resultantes de la encuesta. Uno con todos los campos bien rellenados y un segundo fichero al que le faltan campos. Con el primer fichero debo rellenar el segundo.  
-Hago por lo tanto un modelo para rellenar el segundo.
-### Set de train y test
-Creo un trainSet y testSet. Lo hago a mano. ¿No te lo hace eso el caret automáticamente?
-### El modelo en sí
-Con Caret hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
-Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
-lo que sé es que tengo que usar esto:
+En este ejercicio hacemos dos modelos (o uno dos veces). El primero es para completar las soluciones faltantes del estudio. Una vez que tengamos todas las instancias completas hacernos un segundo modelo con el que concluir cual es el tipo de cliente que tenemos.  
+Lo que sé es que tengo que usar esto:
 * data splitting
 * pre-processing
 * feature selection
 * model tuning using resampling
 * variable importance estimation
+
+## Completando las carencias.
+Como se indica en la tarea tenemos dos ficheros resultantes de la encuesta. Uno con todos los campos bien rellenados y un segundo fichero al que le faltan campos. Con el primer fichero debo rellenar el segundo.  
+Hago por lo tanto un modelo para rellenar el segundo.
+### Set de train y test
+Creo un trainSet y testSet. Antes lo hacía a mano. Caret lo hace por mi.
 
 #### data splitting
 debo abandonar el código:
@@ -32,4 +29,11 @@ trainPosition <- createDataPartition(dataFormated$brand, p = .75, list = FALSE)
 trainSet <- dataFormated[trainPosition,]
 testSet <- dataFormated[-trainPosition,]
 ````
-Es interesante ver que en la primera forma no se indica qué atributo es el importante y por lo tanto quizás se escoja un subconjunto no representativo. en la segunda forma indico que la columna clave es *brand* y por lo tanto  la función imagino que busca la manera de que haya suficientes representantes de cada clase para que no haya sesgo o desvío (bias)
+Es interesante ver que en la primera forma no se indica qué atributo es el importante y por lo tanto quizás se escoja un subconjunto no representativo. En la segunda forma indico que la columna clave es *brand* y por lo tanto  la función imagino que busca la manera de que haya suficientes representantes de cada clase para que no haya sesgo o desvío (bias). Esto era muy difícil de ver si lo hacía a mano.
+
+
+### El modelo en sí
+Con Caret hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
+Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
+
+s)
