@@ -10,8 +10,8 @@ o
 ### Matriz de confusión:
 [búsqueda](https://www.google.es/search?q=matriz+de+confusion&oq=matriz+de+confusi&aqs=chrome.0.0j69i57j0l4.3192j0j7&sourceid=chrome&ie=UTF-8)
 
-[sensibilidad](https://es.wikipedia.org/wiki/Sensibilidad_(epidemiolog%C3%ADa))
-[matriz en inglés](http://www2.cs.uregina.ca/~dbd/cs831/notes/confusion_matrix/confusion_matrix.html)
+[sensibilidad](https://es.wikipedia.org/wiki/Sensibilidad_(epidemiolog%C3%ADa)) ; 
+[matriz en inglés](http://www2.cs.uregina.ca/~dbd/cs831/notes/confusion_matrix/confusion_matrix.html) ; 
 [ en Esp](https://es.wikipedia.org/wiki/Matriz_de_confusi%C3%B3n) 
 ### Deming Shewhart
 [vignette](https://cran.r-project.org/web/packages/qualityTools/vignettes/qualityTools.pdf) ;
