@@ -1,0 +1,11 @@
+# Primera aproximación: revisión datos
+## Introducción
+## Formato correcto.
+Lo primero es ver si todos las columnas tienen los datos en el formato deseado. En este caso es si son enteros o float los que deben serlo y si son categóricas las que lo deban ser. En el caso de las categóricas puede ser necesario ver si están todas las clases.
+## Luego buscar NA (si es que no salieron ya en el párrafo anterior).
+## Filas tramposas
+Luego buscar filas que sean copias de otras (trampas en los datos-instancias).
+## Operaciones correctas.
+Luego buscar columnas que sean resultados de operaciones de otras. ¿Están los cálculos bien hechos? No debo fiarme y repasarlos yo.
+## outliers
+Los outliers son cifras que se salen del comportamiento del grupo. ¿Son correctas? ¿Las debo eliminar por incorrectas o por el contrario su comportamiento es especial y debo atenderlas? En cualquier caso debo anotar las que quito y porqué.
