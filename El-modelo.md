@@ -10,3 +10,24 @@ Creo un trainSet y testSet. Lo hago a mano. ¿No te lo hace eso el caret automá
 ### El modelo en sí
 Con Caret hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
 Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
+lo que sé es que tengo que usar esto:
+* data splitting
+* pre-processing
+* feature selection
+* model tuning using resampling
+* variable importance estimation
+
+#### data splitting
+debo abandonar el código:
+````
+trainPosition <- sample(x = nrow(dataFormated), size = (round(nrow(dataFormated)*0.75)) )
+trainSet <- dataFormated[trainPosition, ]
+testSet <- dataFormated[-trainPosition, ]
+````
+para adoptar algo así:
+````
+# define an 75%/25% train/test split of the dataset
+inTraining <- createDataPartition(WholeYear$TotalSolarRad, p = .75, list = FALSE)
+training <- WholeYear[inTraining,]
+testing <- WholeYear[-inTraining,]
+````
