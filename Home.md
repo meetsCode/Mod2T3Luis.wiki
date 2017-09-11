@@ -6,7 +6,7 @@ Debo tener claro qué estoy haciendo en este ejercicio y aprovechar su punto cla
 Está claro que este es un ejercicio en el que ya debo mostrar mis conocimientos pero también debo descubrir mis carencias y cubirlas.
 [R squared?](http://people.duke.edu/~rnau/rsquared.htm) 
 o 
-[hipótesis nula?](http://psc.dss.ucdavis.edu/faculty_sites//sommerb/sommerdemo/stat_inf/null.htm)
+[hipótesis nula?](http://psc.dss.ucdavis.edu/faculty_sites//sommerb/sommerdemo/stat_inf/null.htm) o MAPE y ROC?
 ### Matriz de confusión:
 [búsqueda](https://www.google.es/search?q=matriz+de+confusion&oq=matriz+de+confusi&aqs=chrome.0.0j69i57j0l4.3192j0j7&sourceid=chrome&ie=UTF-8)
 
