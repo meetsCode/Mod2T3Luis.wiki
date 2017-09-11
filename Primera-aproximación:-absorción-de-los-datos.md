@@ -14,10 +14,8 @@ dataFormated$salary <- round(dataRaw$salary, digits = 2)
 . . .   
 dataFormated$credit <- as.integer(dataRaw$credit)   
 . . .    
-factor(dataRaw, levels = c(0, 1, 2, 3, 4),  
-                labels = c("Less_than_High_School_Degree",    
-                           "Master_s_Doctoral_or_Professional_Degree"))
+dataFormated$brand <- factor(dataRaw$brand, levels = 0:1,
+                               labels = c("Acer", "Sony"))
 ````
-Las etiquetas **levels** y **labels** ayudan a resolver el problema de la factorización.
-
-como se ve
+Las etiquetas **levels** y **labels** ayudan a resolver el problema de la categorización ( factor() ).
+e
