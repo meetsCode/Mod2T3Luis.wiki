@@ -19,7 +19,7 @@ o
 
 
 ## Ejercicio.
-El ejercicio es sencillo. Una empresa ha hecho una encuesta para conocer las marcas que prefieren sus clientes en función de algunas de sus atributos. Es lógico pensar que se encontrará una relación entre el sueldo y marcas caras pero ¿Hay algo más?
+El ejercicio es sencillo. Una empresa ha hecho una encuesta para **conocer las marcas que prefieren sus clientes** en función de algunas de sus atributos. Es lógico pensar que se encontrará una relación entre el sueldo y marcas caras pero ¿Hay algo más?
 El caso es que al recoger la encuesta algunos datos se han perdido. Para no perder esa información se pide que completemos los datos con lo que sí sabemos y luego hagamos el análisis.
 Me entregan dos ficheros. En uno tenemos las instancias completas y en el otro tenemos las instancias defectuosas.
 
@@ -28,7 +28,7 @@ Primero me gustaría poder hacer el ejercicio sin instancias defectuosas. ¿Ser�
 Por último debo predecir los datos faltantes y con todos ellos volver a empezar.
 
 ## Modo de programación
-Lo que haré será tener una "hojaEnSucio.R". En ella me siento libre de realizar todas las pruebas de código que desee. No tengo que ir borrando mis ensayos sino que las líneas se van acumulado consecutivamente. Aquellas líneas que se consoliden para la correcta ejecución del ejercicio se pasan al documento "PasosFuncionan.R"
+Lo que haré será tener una "*hojaEnSucio.R*". En ella me siento libre de realizar todas las pruebas de código que desee. No tengo que ir borrando mis ensayos sino que las líneas se van acumulado consecutivamente. Aquellas líneas que se consoliden para la correcta ejecución del ejercicio se pasan al documento "*PasosFuncionan.R*"
  
 ## Avance
 Primera aproximación: [imito lo de resources](https://github.com/meetsCode/Mod2T3Luis/wiki/Primera-aproximación:-imito-lo-de-resources#primera-aproximación-imito-lo-de-resources)  
