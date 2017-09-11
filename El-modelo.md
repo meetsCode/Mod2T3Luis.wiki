@@ -59,7 +59,7 @@ knnModel <- train(brand ~.,
                   preProcess=c("center","scale"),
                   tuneLength=10)
 ````
-
+Me ha tardado unos XX minutos (23:07 hasta 23:12) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU
 
 ***
 
