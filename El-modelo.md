@@ -20,14 +20,15 @@ lo que sé es que tengo que usar esto:
 #### data splitting
 debo abandonar el código:
 ````
-trainPosition <- sample(x = nrow(dataFormated), size = (round(nrow(dataFormated)*0.75)) )
+trainPosition <- sample(x = nrow(dataFormated), 
+                        size = (round(nrow(dataFormated)*0.75)) )
 trainSet <- dataFormated[trainPosition, ]
 testSet <- dataFormated[-trainPosition, ]
 ````
 para adoptar algo así:
 ````
 # define an 75%/25% train/test split of the dataset
-inTraining <- createDataPartition(WholeYear$TotalSolarRad, p = .75, list = FALSE)
-training <- WholeYear[inTraining,]
-testing <- WholeYear[-inTraining,]
+trainPosition <- createDataPartition(dataFormated$TotalSolarRad, p = .75, list = FALSE)
+trainSet <- WholeYear[trainPosition,]
+testSet <- WholeYear[-trainPosition,]
 ````
