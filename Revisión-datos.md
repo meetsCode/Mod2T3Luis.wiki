@@ -16,4 +16,4 @@ Los outliers son cifras que se salen del comportamiento del grupo. ¿Son correct
 ### Correlación, Overfit
 ¿Hay columnas relacionadas que contienen dos veces la misma información. Hay métodos muy sensibles al overfit y eso hay que tenerlo en cuenta.
 ## Final
-Cuando los datos están limpios puedo pasar al siguiente paso: El modelo
+Cuando los datos están limpios puedo pasar al siguiente paso: [El modelo](https://github.com/meetsCode/Mod2T3Luis/wiki/El-modelo)
