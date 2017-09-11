@@ -35,5 +35,44 @@ Es interesante ver que en la primera forma no se indica qué atributo es el impo
 ### El modelo en sí
 Con Caret hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
 Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
+#### Cross-validation
+primero debo programar el Cross-validation. Esto ni tan siquiera lo hice a mano la vez anterior porque era muy complejo. Ahora es tan fácil como indicarlo en una línea de esa manera:
+````
+#10 fold cross validation
+fitControl <- trainControl(method = "repeatedcv", number = 10, repeats = 10)
+````
+Lo de *repeatedcv* imagino que significa que lo repita por CV (Cross-Validation)
 
-s)
+#### El modelo en sí
+El modelo lo llevo a cabo así:
+````
+#train Stepwise Linear regression model
+LMFit1 <- train(TotalSolarRad~., data = training, method = "leapSeq", trControl=fitControl)
+````
+En mi caso y como busco el KNN busco en la lista de esta web y lo dejo:
+
+````
+knnModel <- train(brand ~.,
+                  data=trainSet,
+                  method="knn",
+                  trControl=fitControl,
+                  preProcess=c("center","scale"),
+                  tuneLength=10)
+````
+
+
+***
+
+#predictor variables
+predictors(LMFit1)
+
+
+#make predictions
+testPredLM1 <- predict(LMFit1, testing)
+
+
+#performace measurment
+postResample(testPredLM1, testing$TotalSolarRad)
+
+#plot predicted verses actual
+plot(testPredLM1,testing$TotalSolarRad)
