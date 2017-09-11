@@ -19,3 +19,7 @@ dataFormated$brand <- factor(dataRaw$brand, levels = 0:1,
 ````
 Las etiquetas **levels** y **labels** ayudan a resolver el problema de la categorización ( factor() ).
 e
+
+
+## Final
+Cuando sé que datos están bien absorvidos puedo pasar al siguiente paso: El modelo
