@@ -1,8 +1,10 @@
 # Primera aproximación: revisión datos
 ## Introducción
+La revisión de los datos es una tarea obligatoria que no debo saltarme nunca.
 ## Formato correcto.
 Lo primero es ver si todos las columnas tienen los datos en el formato deseado. En este caso es si son enteros o float los que deben serlo y si son categóricas las que lo deban ser. En el caso de las categóricas puede ser necesario ver si están todas las clases.
-## Luego buscar NA (si es que no salieron ya en el párrafo anterior).
+## Tengo NA?
+Luego buscar NA (si es que no salieron ya en el párrafo anterior).
 ## Filas tramposas
 Luego buscar filas que sean copias de otras (trampas en los datos-instancias).
 ## Operaciones correctas.
