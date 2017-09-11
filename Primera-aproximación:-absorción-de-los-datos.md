@@ -22,4 +22,4 @@ e
 
 
 ## Final
-Cuando sé que datos están bien absorvidos puedo pasar al siguiente paso: El modelo
+Cuando sé que datos están bien absorvidos puedo pasar al siguiente paso: [revisión de los datos absorbidos](https://github.com/meetsCode/Mod2T3Luis/wiki/Revisión-datos)
