@@ -28,7 +28,8 @@ testSet <- dataFormated[-trainPosition, ]
 para adoptar algo así:
 ````
 # define an 75%/25% train/test split of the dataset
-trainPosition <- createDataPartition(dataFormated$TotalSolarRad, p = .75, list = FALSE)
+trainPosition <- createDataPartition(dataFormated$brand, p = .75, list = FALSE)
 trainSet <- WholeYear[trainPosition,]
 testSet <- WholeYear[-trainPosition,]
 ````
+Es interesante ver que en la primera forma no se indica qué atributo es el importante y por lo tanto quizás se escoja un subconjunto no representativo. en la segunda forma indico que la columna clave es *brand* y por lo tanto  la función imagino que busca la manera de que haya suficientes representantes de cada clase para que no haya sesgo o desvío (bias)
