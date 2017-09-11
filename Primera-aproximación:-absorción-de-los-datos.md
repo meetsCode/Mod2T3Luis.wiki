@@ -8,7 +8,7 @@ Las columnas sueldos y prestamos tienen más decimales de los que deberían pero
 Observo que los nombres de las columnas no son como en la actividad se espera. También lo cambiaré desde R.   
 ## Código en R.
 Este es una representación de las líneas más importantes de este código.
-
+`esto sea co´digo `
 ``
 dataFormated$salary <- round(dataRaw$salary, digits = 2)  
 . . .   
