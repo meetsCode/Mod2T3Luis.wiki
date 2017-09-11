@@ -10,8 +10,7 @@ Observo que los nombres de las columnas no son como en la actividad se espera. T
 Este es una representación de las líneas más importantes de este código.
 
 ``
-dataFormated$salary <- round(dataRaw$salary, digits = 2)   
-
+dataFormated$salary <- round(dataRaw$salary, digits = 2)  
 . . .   
 
 dataFormated$credit <- as.integer(dataRaw$credit)   
