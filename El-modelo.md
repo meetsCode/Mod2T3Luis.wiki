@@ -107,17 +107,31 @@ The final value used for the model was k = 19.
 ````
 No entiendo el mensaje de "parameters" ¿Se limita a enumerarlos?
 
-El caso es que K=19 es el ideal.
+El caso es que K=19 es el ideal.  Pero la práctica me pide que Evalue en función de Accuracy y Kappa. NO SÉ HACER ESO!!!!!
 
+### Probando el modelo (testing).
+Ahora pruebo el resultado el modelo con una cantidad de la que conozco el resultado.
+````
+> #make predictions
+> examenModelo <- predict(knnModel, testSet)
+> postResample(examenModelo, testSet$brand)
+  Accuracy      Kappa 
+0.60304122 0.06136794
 
+> #plot predicted verses actual
+> plot(examenModelo, testSet$brand)
+````
+
+¿Y aquí cómo comparo con lo que debería? ¿Si la Accuracy o la Kappa es mayor o menor es bueno o malo? ¿Cual es la diferencia asumible?
+
+Para K=19  0.6022682  0.06497997  parece igual ¿Lo es?
+
+La gráfica es esta![comparativa observado-calculado con testSet](Mod2T3Luis/graficaTestSetPrueba.png)
 ***
 
-#predictor variables
-predictors(LMFit1)
 
 
-#make predictions
-testPredLM1 <- predict(LMFit1, testing)
+
 
 
 #performace measurment
