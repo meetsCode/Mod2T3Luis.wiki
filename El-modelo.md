@@ -16,19 +16,19 @@ Creo un trainSet y testSet. Antes lo hacía a mano. Caret lo hace por mi.
 
 #### data splitting
 debo abandonar el código:
-````
+```R
 trainPosition <- sample(x = nrow(dataFormated), 
                         size = (round(nrow(dataFormated)*0.75)) )
 trainSet <- dataFormated[trainPosition, ]
 testSet <- dataFormated[-trainPosition, ]
-````
+```
 para adoptar algo así:
-````
+```R
 # define an 75%/25% train/test split of the dataset
 trainPosition <- createDataPartition(dataFormated$brand, p = .75, list = FALSE)
 trainSet <- dataFormated[trainPosition,]
 testSet <- dataFormated[-trainPosition,]
-````
+```
 Es interesante ver que en la primera forma no se indica qué atributo es el importante y por lo tanto quizás se escoja un subconjunto no representativo. En la segunda forma indico que la columna clave es *brand* y por lo tanto  la función imagino que busca la manera de que haya suficientes representantes de cada clase para que no haya sesgo o desvío (bias). Esto era muy difícil de ver si lo hacía a mano.
 
 
@@ -37,36 +37,36 @@ Con Caret hay que crear tres líneas. Primero creo un objeto que llaman "control
 Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
 #### Cross-validation
 primero debo programar el Cross-validation. Esto ni tan siquiera lo hice a mano la vez anterior porque era muy complejo. Ahora es tan fácil como indicarlo en una línea de esa manera:
-````
+```R
 #10 fold cross validation
 fitControl <- trainControl(method = "repeatedcv", number = 10, repeats = 10)
-````
+```
 Lo de *repeatedcv* imagino que significa que lo repita por CV (Cross-Validation)
 
 #### El modelo en sí
 El modelo lo llevo a cabo así:
-````
+```R
 #train Stepwise Linear regression model
 LMFit1 <- train(TotalSolarRad~., data = training, method = "leapSeq", trControl=fitControl)
-````
+```
 En mi caso y como busco el KNN busco en la lista de esta web y lo dejo:
 
-````
+```R
 knnModel <- train(brand ~.,
                   data=trainSet,
                   method="knn",
                   trControl=fitControl,
                   preProcess=c("center","scale"),
                   tuneLength=10)
-````
+```
 Me ha tardado unos 10 minutos (23:06 hasta 23:16) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
 #### resumen del resultado:
 a los mensajes:
-````
+```R
 knnModel
 #predictor variables
 predictors(knnModel)
-````
+```
 y devuelven:
 ````
 k-Nearest Neighbors 
@@ -111,7 +111,7 @@ El caso es que K=19 es el ideal.  Pero la práctica me pide que Evalue en funci�
 
 ### Probando el modelo (testing).
 Ahora pruebo el resultado el modelo con una cantidad de la que conozco el resultado.
-````
+```R
 > #make predictions
 > examenModelo <- predict(knnModel, testSet)
 > postResample(examenModelo, testSet$brand)
@@ -120,17 +120,12 @@ Ahora pruebo el resultado el modelo con una cantidad de la que conozco el result
 
 > #plot predicted verses actual
 > plot(examenModelo, testSet$brand)
-````
+```
 
 ¿Y aquí cómo comparo con lo que debería? ¿Si la Accuracy o la Kappa es mayor o menor es bueno o malo? ¿Cual es la diferencia asumible?
 
 Para K=19  0.6022682  0.06497997  parece igual ¿Lo es?
 
-![comparativa observado-calculado con testSet](graficaTestSetPrueba.png)
-![comparativa observado-calculado con testSet](Mod2T3Luis/graficaTestSetPrueba.png)
-
-
-![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/graficaTestSetPrueba.png)
 ![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/8ed858eba0f74ceea76c6f7d2ef605ce44efb03f/graficaTestSetPrueba.png)
 
 ***
