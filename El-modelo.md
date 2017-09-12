@@ -126,7 +126,11 @@ Ahora pruebo el resultado el modelo con una cantidad de la que conozco el result
 
 Para K=19  0.6022682  0.06497997  parece igual ¿Lo es?
 
-La gráfica es esta![comparativa observado-calculado con testSet](Mod2T3Luis/graficaTestSetPrueba.png)
+![comparativa observado-calculado con testSet](graficaTestSetPrueba.png)
+![comparativa observado-calculado con testSet](Mod2T3Luis/graficaTestSetPrueba.png)
+
+
+![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/graficaTestSetPrueba.png)
 ***
 
 
