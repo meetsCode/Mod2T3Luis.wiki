@@ -123,8 +123,10 @@ Ahora pruebo el resultado el modelo con una cantidad de la que conozco el result
 ```
 
 ¿Y aquí cómo comparo con lo que debería? ¿Si la Accuracy o la Kappa es mayor o menor es bueno o malo? ¿Cual es la diferencia asumible?
-
-Para K=19  0.6022682  0.06497997  parece igual ¿Lo es?
+              Accuracy    Kappa
+Para K=19     0.6022682  0.06497997  
+Para testing  0.60304122 0.06136794
+parece igual ¿Lo son?
 
 ![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/8ed858eba0f74ceea76c6f7d2ef605ce44efb03f/graficaTestSetPrueba.png)
 
