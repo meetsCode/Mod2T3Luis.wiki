@@ -131,6 +131,8 @@ Para K=19  0.6022682  0.06497997  parece igual ¿Lo es?
 
 
 ![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/graficaTestSetPrueba.png)
+![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/8ed858eba0f74ceea76c6f7d2ef605ce44efb03f/graficaTestSetPrueba.png)
+
 ***
 
 
