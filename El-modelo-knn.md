@@ -1,4 +1,4 @@
-# Escoger el modelo 
+# Construir el modelo knn  
 ## Introducción
 En este ejercicio hacemos dos modelos (o uno dos veces). El primero es para completar las soluciones faltantes del estudio. Una vez que tengamos todas las instancias completas hacernos un segundo modelo con el que concluir cual es el tipo de cliente que tenemos.  
 Lo que sé es que tengo que usar esto:
