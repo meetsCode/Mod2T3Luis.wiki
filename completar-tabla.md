@@ -1,3 +1,4 @@
 # Completar la tabla defectuosa
 ## Introducción
-La primera parte del ejercicio es completar una tabla defectuosa. Usaré 
+Con esto termino la primera parte del ejercicio que es completar una tabla defectuosa.
+Corresponde al punto 3.4 del Plan of Attack.
