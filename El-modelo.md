@@ -183,7 +183,8 @@ Para K=19     0.6022682  0.06497997
 Para testing  0.60304122 0.06136794
 parece igual ¿Lo son?
 
-![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/8ed858eba0f74ceea76c6f7d2ef605ce44efb03f/graficaTestSetPrueba.png)
+![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/master/graficaTestSetPrueba.png)
+
 #### con la semilla 998
 ```R
 > #make predictions
@@ -197,7 +198,7 @@ parece igual ¿Lo son?
 ```
 Con esta nueva semilla he mejorado de un 6% de Kappa a un 10% de Kappa !!!!
 Se puede ver como la diagonal de abajo a arriba ha engordado frente a la gráfica anterior.
-![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/8ed858eba0f74ceea76c6f7d2ef605ce44efb03f/graficaTestSetPrueba2.png)
+![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/master/graficaTestSetPrueba2.png)
 
 ***
 
