@@ -61,6 +61,9 @@ knnModel <- train(brand ~.,
 ```
 Me ha tardado unos 10 minutos (23:06 hasta 23:16) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
 #### resumen del resultado:
+He observado resultados muy distintos en función de la semilla estadística usada.
+##### semilla 1234 
+con el código `set.seed(1234)`y tras los cálculos anteriores obtuve
 a los mensajes:
 ```R
 knnModel
@@ -109,8 +112,60 @@ No entiendo el mensaje de "parameters" ¿Se limita a enumerarlos?
 
 El caso es que K=19 es el ideal.  Pero la práctica me pide que Evalue en función de Accuracy y Kappa. NO SÉ HACER ESO!!!!!
 
+##### semilla 998 
+con el código `set.seed(998)` y tras los cálculos anteriores obtuve
+a los mensajes:
+```R
+knnModel
+#predictor variables
+predictors(knnModel)
+```
+y devuelven:
+
+```
+> knnModel
+k-Nearest Neighbors 
+
+7501 samples
+   6 predictor
+   2 classes: 'Acer', 'Sony' 
+
+Pre-processing: centered (34), scaled (34) 
+Resampling: Cross-Validated (10 fold, repeated 10 times) 
+Summary of sample sizes: 6751, 6751, 6751, 6751, 6751, 6750, ... 
+Resampling results across tuning parameters:
+
+  k   Accuracy   Kappa     
+   5  0.5541795  0.02976663
+   7  0.5713361  0.04999289
+   9  0.5846143  0.06192704
+  11  0.5908004  0.06425526
+  13  0.5968798  0.06767589
+  15  0.5989332  0.06539664
+  17  0.5975860  0.05599329
+  19  0.5953862  0.04497528
+  21  0.5927337  0.03338779
+  23  0.5927202  0.02843859
+
+Accuracy was used to select the optimal model using  the largest value.
+The final value used for the model was k = 15.
+```
+y 
+```
+> predictors(knnModel)
+ [1] "salary"                                         "age"                                           
+ [3] "elevelHigh_School_Degree"                       "elevelSome_College"                            
+ [5] "elevelx4_Year_College_Degree"                   "elevelMaster_s_Doctoral_or_Professional_Degree"
+ [7] "carBuick"                                       "carCadillac"                                   
+ [9] "carChevrolet"                                   "carChrysler"                                   
+[11] "carDodge"                                       "carFord" 
+```
+respectivamente.
+Una tabla aquí estaría bien. ¿Puedo hacer eso en Marckdown?
+
 ### Probando el modelo (testing).
 Ahora pruebo el resultado el modelo con una cantidad de la que conozco el resultado.
+#### con la semilla 1234
 ```R
 > #make predictions
 > examenModelo <- predict(knnModel, testSet)
@@ -129,6 +184,18 @@ Para testing  0.60304122 0.06136794
 parece igual ¿Lo son?
 
 ![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/8ed858eba0f74ceea76c6f7d2ef605ce44efb03f/graficaTestSetPrueba.png)
+#### con la semilla 998
+```R
+> #make predictions
+> examenModelo <- predict(knnModel, testSet)
+> postResample(examenModelo, testSet$brand)
+  Accuracy      Kappa 
+0.6166467 0.1063153
+
+> #plot predicted verses actual
+> plot(examenModelo, testSet$brand)
+```
+Con esta nueva semilla he mejorado de un 6% de Kappa a un 10% de Kappa !!!!
 
 ***
 
