@@ -12,7 +12,7 @@ Lo que sé es que tengo que usar esto:
 Como se indica en la tarea tenemos dos ficheros resultantes de la encuesta. Uno con todos los campos bien rellenados y un segundo fichero al que le faltan campos. Con el primer fichero debo rellenar el segundo.  
 Hago por lo tanto un modelo para rellenar el segundo.
 ### Set de train y test
-Creo un trainSet y testSet. Antes lo hacía a mano. Caret lo hace por mi.
+Creo un trainSet y testSet. Antes lo hacía a mano. El paquete *caret* lo hace por mi.
 
 #### data splitting
 debo abandonar el código:
@@ -33,10 +33,10 @@ Es interesante ver que en la primera forma no se indica qué atributo es el impo
 
 
 ### El modelo en sí
-Con Caret hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
+Con *caret* hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
 Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
 #### Cross-validation
-primero debo programar el Cross-validation. Esto ni tan siquiera lo hice a mano la vez anterior porque era muy complejo. Ahora es tan fácil como indicarlo en una línea de esa manera:
+primero debo programar el *cross-validation*. Esto ni tan siquiera lo hice a mano la vez anterior porque era muy complejo. Ahora es tan fácil como indicarlo en una línea de esa manera:
 ```R
 #10 fold cross validation
 fitControl <- trainControl(method = "repeatedcv", number = 10, repeats = 10)
@@ -63,8 +63,7 @@ Me ha tardado unos 10 minutos (23:06 hasta 23:16) en un MacBook pro de 2010 con 
 #### resumen del resultado:
 He observado resultados muy distintos en función de la semilla estadística usada.
 ##### semilla 1234 
-con el código `set.seed(1234)`y tras los cálculos anteriores obtuve
-a los mensajes:
+con el código `set.seed(1234)`y tras los cálculos anteriores obtuve los mensajes:
 ```R
 knnModel
 #predictor variables
@@ -110,7 +109,8 @@ The final value used for the model was k = 19.
 ````
 No entiendo el mensaje de "parameters" ¿Se limita a enumerarlos?
 
-El caso es que K=19 es el ideal.  Pero la práctica me pide que Evalue en función de Accuracy y Kappa. NO SÉ HACER ESO!!!!!
+El caso es que K=19 es el ideal.  Pero la práctica me pide que Evalue en función de Accuracy y Kappa. El caso es que por Accuracy gana K=19 pero por Kappa gana K=11
+NO SÉ HACER ESO!!!!!Por qué sacrifico el Kappa? 
 
 ##### semilla 998 
 con el código `set.seed(998)` y tras los cálculos anteriores obtuve
@@ -161,7 +161,8 @@ y
 [11] "carDodge"                                       "carFord" 
 ```
 respectivamente.
-Una tabla aquí estaría bien. ¿Puedo hacer eso en Marckdown?
+Una tabla aquí estaría bien.  Puedo hacer una tabla si uso el paquete *pander*. Ver el código de *PasosFuncionan.R* función `pander()`
+
 
 ### Probando el modelo (testing).
 Ahora pruebo el resultado el modelo con una cantidad de la que conozco el resultado.
@@ -196,7 +197,7 @@ parece igual ¿Lo son?
 > #plot predicted verses actual
 > plot(examenModelo, testSet$brand)
 ```
-Con esta nueva semilla he mejorado de un 6% de Kappa a un 10% de Kappa !!!!
+Con esta nueva semilla he mejorado de un 6% a un 10% de Kappa !!!!
 Se puede ver como la diagonal de abajo a arriba ha engordado frente a la gráfica anterior.
 ![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/master/graficaTestSetPrueba2.png)  
 
