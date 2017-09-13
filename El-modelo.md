@@ -113,8 +113,7 @@ El caso es que K=19 es el ideal.  Pero la práctica me pide que Evalue en funci�
 NO SÉ HACER ESO!!!!!Por qué sacrifico el Kappa? 
 
 ##### semilla 998 
-con el código `set.seed(998)` y tras los cálculos anteriores obtuve
-a los mensajes:
+con el código `set.seed(998)` y tras los cálculos anteriores obtuve los mensajes:
 ```R
 knnModel
 #predictor variables
