@@ -198,8 +198,9 @@ parece igual ¿Lo son?
 ```
 Con esta nueva semilla he mejorado de un 6% de Kappa a un 10% de Kappa !!!!
 Se puede ver como la diagonal de abajo a arriba ha engordado frente a la gráfica anterior.
-![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/master/graficaTestSetPrueba2.png)
-Con Pander la cosa se vería así:
+![comparativa observado-calculado con testSet](https://github.com/meetsCode/Mod2T3Luis/blob/master/graficaTestSetPrueba2.png)  
+
+Con Pander la cosa se vería así:... esto tengo que estudiarlo.
 ```R
 ft_orig <- frqtab(wdbc$diagnosis)
 pander(ft_orig, style="rmarkdown", caption="Original diagnosis frequencies (%)")
