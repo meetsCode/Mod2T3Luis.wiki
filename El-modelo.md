@@ -229,5 +229,7 @@ postResample(testPredLM1, testing$TotalSolarRad)
 plot(testPredLM1,testing$TotalSolarRad)
 
 
-## Final
+## Conclusión.
+Tengo un modelo con una accuracy y una kappa aceptables pero no buenas. Aún así tiro adelante con esto.
+## Final.
 Con el modelo ya construido voy al siguiente paso: [predicciones](https://github.com/meetsCode/Mod2T3Luis/wiki/El-modelo)
