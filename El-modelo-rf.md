@@ -8,8 +8,8 @@ En el punto anterior nos pedían que tuviéramos en cuentas estos puntos:
 * feature selection
 * model tuning using resampling
 * variable importance estimation
-De lo anterior los tres últimos puntos no sé cómo abordarlos. ¿Feature selección? ¿Cómo puedo hacer eso con variables categóricas (en este caso nominales)? Con contínuas lo tenía claro: `cor()` era la función delatora. Creo que voy a salirme de R para volver a Weka porque tenía una manera de visualizar los datos muy cómoda.
 
+Los tres últimos puntos no sé cómo abordarlos. ¿Feature selección? ¿Cómo puedo hacer eso con variables categóricas (en este caso nominales)? Con contínuas lo tenía claro: `cor()` era la función delatora. Creo que voy a salirme de R para volver a Weka porque tenía una manera de visualizar los datos muy cómoda.
 
 ## Set de train y test
 Para poder comparar RF y knn debo usar los mismos datos. En este caso usaré de la misma manera los mismos trainSet y testSet. En este apartado, por lo tanto no hago nada. 
@@ -29,7 +29,7 @@ knnModel <- train(brand ~.,
                   metric="Accuracy",
                   tuneLength=3)
 ```
-Me ha tardado unos 40 minutos (19:07 hasta 19:47) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
+Me ha tardado unos 50 minutos (19:07 hasta 19:57) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
 
 #### resumen del resultado:
 He observado resultados muy distintos en función de la semilla estadística usada.
