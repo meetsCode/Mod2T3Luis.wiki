@@ -1,65 +1,36 @@
-# Construir el modelo knn  
+# Construir el modelo RF (Random Forest)  
 ## Introducción
-En este ejercicio hacemos dos modelos (o uno dos veces). El primero es para completar las soluciones faltantes del estudio. Una vez que tengamos todas las instancias completas hacernos un segundo modelo con el que concluir cual es el tipo de cliente que tenemos.  
-Lo que sé es que tengo que usar esto:
+En este ejercicio corresponde al punto 3.4 del Plan of Attack. La intención es repetir los cálculos anteriores pero con un modelo distinto, el Random Forest (RF). Una vez que tengamos ambos estudios compararemos los resultados y escogeremos a uno de ellos para realizar la predicción de los datos faltantes.
+No tengo claro aún cómo podremos dar consejos a los ejecutivos para dirigir mejor a la empresa.
+En el punto anterior nos pedían que tuviéramos en cuentas estos puntos:
 * data splitting
 * pre-processing
 * feature selection
 * model tuning using resampling
 * variable importance estimation
-
-## Completando las carencias.
-Como se indica en la tarea tenemos dos ficheros resultantes de la encuesta. Uno con todos los campos bien rellenados y un segundo fichero al que le faltan campos. Con el primer fichero debo rellenar el segundo.  
-Hago por lo tanto un modelo para rellenar el segundo.
-### Set de train y test
-Creo un trainSet y testSet. Antes lo hacía a mano. El paquete *caret* lo hace por mi.
-
-#### data splitting
-debo abandonar el código:
-```R
-trainPosition <- sample(x = nrow(dataFormated), 
-                        size = (round(nrow(dataFormated)*0.75)) )
-trainSet <- dataFormated[trainPosition, ]
-testSet <- dataFormated[-trainPosition, ]
-```
-para adoptar algo así:
-```R
-# define an 75%/25% train/test split of the dataset
-trainPosition <- createDataPartition(dataFormated$brand, p = .75, list = FALSE)
-trainSet <- dataFormated[trainPosition,]
-testSet <- dataFormated[-trainPosition,]
-```
-Es interesante ver que en la primera forma no se indica qué atributo es el importante y por lo tanto quizás se escoja un subconjunto no representativo. En la segunda forma indico que la columna clave es *brand* y por lo tanto  la función imagino que busca la manera de que haya suficientes representantes de cada clase para que no haya sesgo o desvío (bias). Esto era muy difícil de ver si lo hacía a mano.
+De lo anterior los tres últimos puntos no sé cómo abordarlos. ¿Feature selección? ¿Cómo puedo hacer eso con variables categóricas (en este caso nominales)? Con contínuas lo tenía claro: `cor()` era la función delatora. Creo que voy a salirme de R para volver a Weka porque tenía una manera de visualizar los datos muy cómoda.
 
 
-### El modelo en sí
-Con *caret* hay que crear tres líneas. Primero creo un objeto que llaman "control", marco la semilla para el cálculo y por último genero el modelo en sí.  
-Realmente no sé para qué sirve esto del Control. Es que tampoco entiendo qué parámetros le estoy metiendo. Puf.
-#### Cross-validation
-primero debo programar el *cross-validation*. Esto ni tan siquiera lo hice a mano la vez anterior porque era muy complejo. Ahora es tan fácil como indicarlo en una línea de esa manera:
-```R
-#10 fold cross validation
-fitControl <- trainControl(method = "repeatedcv", number = 10, repeats = 10)
-```
-Lo de *repeatedcv* imagino que significa que lo repita por CV (Cross-Validation)
+## Set de train y test
+Para poder comparar RF y knn debo usar los mismos datos. En este caso usaré de la misma manera los mismos trainSet y testSet. En este apartado, por lo tanto no hago nada. 
 
-#### El modelo en sí
-El modelo lo llevo a cabo así:
-```R
-#train Stepwise Linear regression model
-LMFit1 <- train(TotalSolarRad~., data = training, method = "leapSeq", trControl=fitControl)
-```
-En mi caso y como busco el KNN busco en la lista de esta web y lo dejo:
+## Cross-validation
+Al igual que en punto anterior usaré el mismo control de Cross-validation que ya está generado. Eso me permite comparar correctamente los resultados.
+
+## El modelo en sí
+El modelo es fácil de implementar:
 
 ```R
 knnModel <- train(brand ~.,
                   data=trainSet,
-                  method="knn",
+                  method="rf",
                   trControl=fitControl,
-                  preProcess=c("center","scale"),
-                  tuneLength=10)
+                  #preProcess=c("center","scale"),
+                  metric="Accuracy",
+                  tuneLength=3)
 ```
-Me ha tardado unos 10 minutos (23:06 hasta 23:16) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
+Me ha tardado unos 10 minutos (19:07 hasta 19:17) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
+
 #### resumen del resultado:
 He observado resultados muy distintos en función de la semilla estadística usada.
 ##### semilla 1234 
