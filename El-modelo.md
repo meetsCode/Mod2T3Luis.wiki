@@ -220,16 +220,14 @@ Table: Original frequencies (%)
 
 Table: Original frequencies (%)
 
-
 ***
-
-
-
-
-
 
 #performace measurment
 postResample(testPredLM1, testing$TotalSolarRad)
 
 #plot predicted verses actual
 plot(testPredLM1,testing$TotalSolarRad)
+
+
+## Final
+Con el modelo ya construido voy al siguiente paso: [predicciones](https://github.com/meetsCode/Mod2T3Luis/wiki/El-modelo)
