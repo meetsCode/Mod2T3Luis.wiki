@@ -29,7 +29,7 @@ knnModel <- train(brand ~.,
                   metric="Accuracy",
                   tuneLength=3)
 ```
-Me ha tardado unos 50 minutos (19:07 hasta 19:57) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
+Me ha tardado 1 hora y 32 minutos (19:07 hasta 20:39) en un MacBook pro de 2010 con 4Gigas de Ram y de dos núcleos. Se puso caliente la CPU.
 
 #### resumen del resultado:
 He observado resultados muy distintos en función de la semilla estadística usada.
