@@ -35,7 +35,8 @@ Me ha tardado 1 hora y 32 minutos (19:07 hasta 20:39) en un MacBook pro de 2010 
 He observado resultados muy distintos en función de la semilla estadística usada.
 ##### semilla 1234 
 con el código `set.seed(1234)`y tras los cálculos anteriores obtuve los mensajes:
-```R> examenModeloRF <- predict(modelRF, testSet)  #make predictions
+```R
+> examenModeloRF <- predict(modelRF, testSet)  #make predictions
 > postResample(examenModeloRF, testSet$brand)  #performace measurment
  Accuracy     Kappa 
 0.9215686 0.8335783 
